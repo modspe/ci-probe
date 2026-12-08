@@ -1,0 +1,20 @@
+name: pmac2
+
+on:
+  workflow_dispatch:
+
+jobs:
+  maclatest:
+    runs-on: macos-latest
+    steps:
+      - run: echo MACOS_LATEST_OK && sw_vers
+
+  mac13:
+    runs-on: macos-13
+    steps:
+      - run: echo MACOS13_OK && sw_vers
+
+  win:
+    runs-on: windows-latest
+    steps:
+      - run: echo WINDOWS_OK
