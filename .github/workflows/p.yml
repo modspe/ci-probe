@@ -1,0 +1,4 @@
+name: p
+on:/n  push:/n    branches: [main]
+  workflow_dispatch:/njobs:/n  t:/n    runs-on: ubuntu-latest
+    steps:/n      - run: echo PUBLIC_RUNNER_OK
